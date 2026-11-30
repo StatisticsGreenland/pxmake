@@ -4,6 +4,8 @@
 
 ## pxmake 0.22.0
 
+CRAN release: 2026-10-29
+
 ### Bug fixes and minor improvements
 
 - Add generic fors ‘px_micro’, ‘px_save’ and ‘px_validate’ to
